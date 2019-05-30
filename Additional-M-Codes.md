@@ -1,4 +1,6 @@
 ### Some additional M codes supported by Grbl32:
+Grbl32 added some extra M-Codes: M62, M63, M66, M67; these are based on the implementation at [linuxcnc M Codes](http://linuxcnc.org/docs/html/gcode/m-code.html), with some minor differences. A custom M100 is added for acceleration scaling.
+
 * M62/M63 : digital output. Examples:
   * To turn ON output bit 0
     ```
