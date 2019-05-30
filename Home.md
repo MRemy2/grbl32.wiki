@@ -1,3 +1,3 @@
 Welcome to the grbl32 wiki!
 
-Definitely a work in progress...
+A work in progress... Check out the pages on the right.
