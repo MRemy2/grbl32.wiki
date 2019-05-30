@@ -8,6 +8,10 @@
     ```
     M63 P1
     ```
+  * The number of digital outputs will depend on the system implementation. A value of 255 for the P word will affect all available outputs. To turn OFF all available bits
+    ```
+    M63 P255
+    ```
 * M66 : wait on digital input. Examples:
   * Wait for input bit 0 to turn ON (go HIGH), timeout after 10 seconds
     ```
@@ -25,6 +29,10 @@
   * Set PWM Channel 7 (RC Servo 7) to a PPM pulse of 2500 usec (usually full right)
     ```
     M67 E7 Q2500
+    ```
+  * The number of PWM outputs will depend on the system implementation. A value of 255 for the E word will affect all available outputs. To turn set ALL available channels to 1500 usec (usually center)
+    ```
+    M67 E255 Q1500
     ```
 * M100 : custom M-code, in code acceleration scaling to something less than 100%.
   * Change accelleration of X axis to 80% of $120
