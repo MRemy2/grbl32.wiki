@@ -5,7 +5,7 @@
   ...
   #endif
   ```
-* For reference, the older AVR codes are kept in:
+* For reference only, the older AVR codes are kept in:
   ```
   #ifdef ATMEGA328P
   ...
