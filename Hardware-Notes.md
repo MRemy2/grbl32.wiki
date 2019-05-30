@@ -11,6 +11,6 @@ It is recommended to use a level-shifter when interfacing with the STM32 series 
 ![F46 Pinout](https://raw.githubusercontent.com/thomast777/media/master/TR/F46-800px.png)
 
 **F46 Design Notes**
-* Even with all the extra IOs, there were still not enough pins. 
+* Even with all the extra IOs, there were still not enough pins for the intended design. So SPI driven IO-Expanders were used.
 * The limit pins are connected externally on an SPI IO-Expander [MCP23S17], with only the interrupt pin from the IO-Expander connected to the F407.
 * Similarly, the digital input pins are also connected to an SPI IO-Expander.
