@@ -14,7 +14,7 @@ Grbl32 added some extra M-Codes: M62, M63, M66, M67; these are based on the impl
     ```
     M63 P255
     ```
-* M66 : wait on digital input. Examples:
+* M66 : wait on digital input. P-word is the bit of control; L-word is the expected level (L3: wait to go HIGH, L4: wait to go LOW); Q-word is the timeout in seconds. Examples:
   * Wait for input bit 0 to turn ON (go HIGH), timeout after 10 seconds
     ```
     M66 P0 L3 Q10
