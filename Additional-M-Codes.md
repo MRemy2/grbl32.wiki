@@ -1,7 +1,7 @@
 ### Some additional M codes supported by Grbl32:
 Grbl32 added some extra M-Codes: M62, M63, M66, M67; these are based on the implementation at [linuxcnc M Codes](http://linuxcnc.org/docs/html/gcode/m-code.html), with some minor differences. A custom M100 is added for acceleration scaling.
 
-* M62/M63 : digital output. Examples:
+* M62/M63 : digital output. P-word is the bit of control. Examples:
   * To turn ON output bit 0
     ```
     M62 P0
@@ -23,7 +23,7 @@ Grbl32 added some extra M-Codes: M62, M63, M66, M67; these are based on the impl
     ```
     M66 P7 L4 Q12.5
     ```
-* M67 : analog output, additional PWM controls. When the PWM timer parameters are configured properly, the following are examples of controlling RC Servo motors:
+* M67 : analog output, additional PWM controls. E-word is the channel, Q-word is the analog value. When the PWM timer parameters are configured properly, the following are examples of controlling RC Servo motors:
   * Set PWM Channel 0 (RC Servo 0) to a PPM pulse of 1000 usec (usually half left)
     ```
     M67 E0 Q1000
@@ -36,8 +36,8 @@ Grbl32 added some extra M-Codes: M62, M63, M66, M67; these are based on the impl
     ```
     M67 E255 Q1500
     ```
-* M100 : custom M-code, in code acceleration scaling to something less than 100%.
-  * Change accelleration of X axis to 80% of $120
+* M100 : custom M-code, in code acceleration scaling to something less than 100%. P-word is the axis (X=0, Y=1, etc...), Q-word is the fractional value of the acceleration (1 = 100%).
+  * Change acceleration of X axis to 80% of $120
     ```
     M100 P0 Q0.8
     ```
